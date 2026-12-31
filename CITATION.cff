@@ -11,3 +11,10 @@ authors:
     orcid: "https://orcid.org/0009-0002-1443-7599"
 license: MIT
 repository-code: "https://github.com/Pr-Nour-kayad-Mohamed/ehk_scci_hepdata_check.py"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25821927"
+    description: "Zenodo, version V2.2"
+  - type: doi
+    value: "10.5281/zenodo.24488303"
+    description: "Zenodo, toutes versions"
