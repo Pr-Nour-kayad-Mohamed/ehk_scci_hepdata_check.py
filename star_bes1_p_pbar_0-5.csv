@@ -1,0 +1,8 @@
+# STAR BES-I, Au+Au 0-5 %, |y|<0.1, dN/dy (Table 6 de arXiv:1701.07065 ; HEPData ins1510593)
+# erreurs : stat+sys combinees, telles que publiees
+sqrts,p,p_err,pbar,pbar_err
+7.7,54.9,6.1,0.39,0.05
+11.5,44.0,5.3,1.5,0.2
+19.6,34.2,4.5,4.2,0.5
+27,31.7,3.8,6.0,0.7
+39,26.5,2.9,8.5,1.0

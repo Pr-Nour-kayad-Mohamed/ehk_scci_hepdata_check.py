@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Si vous utilisez cette note ou ce script, merci de les citer comme ci-dessous."
+title: "EHK-SCCI V2.2 : note de dépôt et premier diagnostic empirique (STAR BES-I, BRAHMS)"
+version: "2.2"
+date-released: "2026-12-31"
+type: software
+authors:
+  - family-names: "Nour Kayad"
+    given-names: "Mohamed"
+    email: "mnkr20232030@gmail.com"
+    orcid: "https://orcid.org/0009-0002-1443-7599"
+license: MIT
+repository-code: "https://github.com/Pr-Nour-kayad-Mohamed/ehk_scci_hepdata_check.py"
